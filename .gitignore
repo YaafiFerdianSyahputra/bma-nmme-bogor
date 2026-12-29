@@ -1,0 +1,6 @@
+data/*.xlsx
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+BMA_results_Citeko.xlsx
+train_last_W*.csv
